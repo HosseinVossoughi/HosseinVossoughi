@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-labelledby="title">
+  <title id="title">Hossein Vossoughi</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101b2b"/>
+      <stop offset="1" stop-color="#12383d"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#84d8c3" stroke-opacity=".2"/>
+    </pattern>
+    <clipPath id="panel">
+      <rect width="960" height="250" rx="20"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="960" height="250" fill="url(#background)"/>
+    <rect x="672" width="288" height="250" fill="url(#grid)"/>
+    <path d="M672 0v250" stroke="#84d8c3" stroke-opacity=".3"/>
+    <path d="M715 165h42l30-42h32l43-56h47M715 198h74l44-54h42l34-40" fill="none" stroke="#80e4ca" stroke-width="2" opacity=".7"/>
+    <path d="M715 92h52l25-31h35M836 204h73" fill="none" stroke="#80e4ca" stroke-width="2" opacity=".35"/>
+    <g fill="#a1f2db">
+      <circle cx="715" cy="165" r="4"/>
+      <circle cx="819" cy="123" r="4"/>
+      <circle cx="909" cy="67" r="4"/>
+    </g>
+    <rect x="54" y="60" width="35" height="4" rx="2" fill="#80e4ca"/>
+    <text x="52" y="132" fill="#f3fcff" font-family="system-ui, Segoe UI, sans-serif" font-size="52" font-weight="700">Hossein Vossoughi</text>
+    <text x="55" y="177" fill="#a1f2db" font-family="ui-monospace, Consolas, monospace" font-size="23">@HosseinVossoughi</text>
+  </g>
+</svg>
